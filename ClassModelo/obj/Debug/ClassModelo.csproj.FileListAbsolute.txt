@@ -1,0 +1,6 @@
+D:\Utp\Aplicaciones Web para I4.0\ProyectoGestionPagos\ClassModelo\bin\Debug\ClassModelo.dll
+D:\Utp\Aplicaciones Web para I4.0\ProyectoGestionPagos\ClassModelo\bin\Debug\ClassModelo.pdb
+D:\Utp\Aplicaciones Web para I4.0\ProyectoGestionPagos\ClassModelo\obj\Debug\ClassModelo.csproj.AssemblyReference.cache
+D:\Utp\Aplicaciones Web para I4.0\ProyectoGestionPagos\ClassModelo\obj\Debug\ClassModelo.csproj.CoreCompileInputs.cache
+D:\Utp\Aplicaciones Web para I4.0\ProyectoGestionPagos\ClassModelo\obj\Debug\ClassModelo.dll
+D:\Utp\Aplicaciones Web para I4.0\ProyectoGestionPagos\ClassModelo\obj\Debug\ClassModelo.pdb

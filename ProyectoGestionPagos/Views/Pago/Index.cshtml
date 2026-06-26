@@ -1,0 +1,44 @@
+﻿@model List<ClassModelo.Pago>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Listado de Pagos</h2>
+
+@if (Model != null && Model.Count > 0)
+{
+    <p>
+        <a href="@Url.Action("CrearPago")">Crear Nuevo Pago</a>
+    </p>
+    <table border="1" class="table">
+        <tr>
+            <th>ID</th>
+            <th>Fecha</th>
+            <th>Forma de Pago</th>
+            <th>Monto</th>
+            <th>Extra</th>
+            <th>Acciones</th>
+        </tr>
+        @foreach (var pago in Model)
+        {
+            <tr>
+                <td>@pago.IdPago</td>
+                <td>@pago.Fecha</td>
+                <td>@pago.FormaPago</td>
+                <td>@pago.MontoPago</td>
+                <td>@pago.Extra</td>
+                <td>
+                    <a href="@Url.Action("DetallesPagos", "Pago", new { id = pago.IdPago })">Detalles</a>
+                    <a href="@Url.Action("EditarPago", "Pago", new { id = pago.IdPago })">Editar</a>
+                    <a href="@Url.Action("EliminarPago", "Pago", new { id = pago.IdPago })">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </table>
+}
+else
+{
+    <p>No hay pagos para mostrar.</p>
+}
+

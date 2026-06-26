@@ -1,0 +1,30 @@
+﻿@model ClassModelo.Material
+@{
+    ViewBag.Title = "DetallesMaterial";
+}
+
+<h1>Detalles del Material</h1>
+
+<div>
+    <h4>ID del Material: @Model.IdMaterial</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>Nombre del Material:</dt>
+        <dd>@Model.NombreMaterial</dd>
+
+        <dt>Marca:</dt>
+        <dd>@Model.Marca</dd>
+
+        <dt>Categoría:</dt>
+        <dd>@Model.Categoria</dd>
+
+        <dt>Unidad de Medida:</dt>
+        <dd>@Model.UnidadMedida</dd>
+    </dl>
+</div>
+
+<div>
+    <a href="@Url.Action("Index", "Material")">Volver al Listado</a>
+</div>
+
+

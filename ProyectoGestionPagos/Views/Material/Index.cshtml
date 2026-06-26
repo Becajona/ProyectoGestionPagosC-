@@ -1,0 +1,43 @@
+﻿@model List<ClassModelo.Material>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Listado de Materiales</h2>
+
+@if (Model != null && Model.Count > 0)
+{
+    <p>
+        <a href="@Url.Action("CrearMaterial")">Crear Nuevo Material</a>
+    </p>
+    <table border="1" class="table">
+        <tr>
+            <th>ID</th>
+            <th>Nombre Material</th>
+            <th>Marca</th>
+            <th>Categoria</th>
+            <th>Unidad Medida</th>
+            <th>Acciones</th>
+        </tr>
+        @foreach (var material in Model)
+        {
+            <tr>
+                <td>@material.IdMaterial</td>
+                <td>@material.NombreMaterial</td>
+                <td>@material.Marca</td>
+                <td>@material.Categoria</td>
+                <td>@material.UnidadMedida</td>
+                <td>
+                    <a href="@Url.Action("EditarMaterial", "Material", new { id = material.IdMaterial })">Editar</a>
+                    <a href="@Url.Action("DetallesMaterial", "Material", new { id = material.IdMaterial })">Detalles</a>
+                    <a href="@Url.Action("EliminarMaterial", "Material", new { id = material.IdMaterial })">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </table>
+}
+else
+{
+    <p>No hay materiales para mostrar.</p>
+}

@@ -1,0 +1,37 @@
+﻿@model ClassModelo.DetallesPago
+@{
+    ViewBag.Title = "EditarDetalle";
+}
+
+<h1>Editar Detalle de Pago</h1>
+
+<div>
+    @using (Html.BeginForm("Editar", "DetallesPago", FormMethod.Post))
+    {
+        @Html.HiddenFor(model => model.IdDetallePago)
+
+        <div class="form-group">
+            <label for="Pago">Pago:</label>
+            @Html.DropDownList("Pago", (IEnumerable<SelectListItem>)ViewBag.Pagos, "Seleccione una Pago", new { @class = "form-control", required = "required" })
+        </div>
+
+        <div class="form-group">
+            <label for="NotaPaga">Nota Pagada:</label>
+            @Html.DropDownList("NotaPaga", (IEnumerable<SelectListItem>)ViewBag.NotasPagadas, "Seleccione una Nota Pagada", new { @class = "form-control", required = "required" })
+        </div>
+
+        <div class="form-group">
+            <label for="MontoNota">Monto de la Nota:</label>
+            @Html.TextBoxFor(model => model.MontoNota, new { @class = "form-control", required = "required" })
+        </div>
+
+        <div class="form-group">
+            <label for="Extra">Extra:</label>
+            @Html.TextBoxFor(model => model.Extra, new { @class = "form-control" })
+        </div>
+
+        <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+        <a href="@Url.Action("Index", "DetallesPago")">Cancelar</a>
+    }
+</div>
+

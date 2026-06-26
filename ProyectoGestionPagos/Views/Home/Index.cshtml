@@ -1,0 +1,23 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+<main>
+    <section class="row" aria-labelledby="welcomeTitle">
+        <h1 id="welcomeTitle">Bienvenido a la Constructora XYZ</h1>
+        <p class="lead">¡Construyendo sueños, edificando el futuro!</p>
+    </section>
+
+    <div class="row">
+        <section class="col-md-6" aria-labelledby="projectsTitle">
+            <h2 id="projectsTitle">Nuestros Proyectos</h2>
+            <p>Descubre los proyectos emocionantes que estamos llevando a cabo actualmente.</p>
+            <p><a class="btn btn-outline-dark" href="@Url.Action("Index", "Obra", new { area = "" })">Explorar Proyectos &raquo;</a></p>
+        </section>
+        <section class="col-md-6" aria-labelledby="paymentsTitle">
+            <h2 id="paymentsTitle">Gestión de Pagos</h2>
+            <p>Administra los pagos a proveedores, contrarecibos pendientes y más.</p>
+            <p><a class="btn btn-outline-dark" href="@Url.Action("Index", "Pago", new { area = "" })">Gestión de Pagos &raquo;</a></p>
+        </section>
+    </div>
+</main>

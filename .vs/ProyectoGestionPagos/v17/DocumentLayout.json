@@ -1,0 +1,800 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\pago\\crearpago.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\pago\\crearpago.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\obra\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\obra\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\obra\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\obra\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\detallespago\\detallesdetallespagos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\detallespago\\detallesdetallespagos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\controllers\\detallespagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\controllers\\detallespagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classbll\\blldetallespago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|solutionrelative:classbll\\blldetallespago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\pago\\editarpago.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\pago\\editarpago.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\pago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\pago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|c:\\users\\jonat\\downloads\\proyectogestionpagos\\proyectogestionpagos\\proyectogestionpagos\\views\\detallespago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\detallespago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classbll\\bllmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|solutionrelative:classbll\\bllmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classmodelo\\obra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|solutionrelative:classmodelo\\obra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classmodelo\\notacompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|solutionrelative:classmodelo\\notacompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classmodelo\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|solutionrelative:classmodelo\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classmodelo\\detallespago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|solutionrelative:classmodelo\\detallespago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classmodelo\\detallecontrarecibo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|solutionrelative:classmodelo\\detallecontrarecibo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classmodelo\\categoriamaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|solutionrelative:classmodelo\\categoriamaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\detallespago\\editardetalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\detallespago\\editardetalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\material\\crearmaterial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\material\\crearmaterial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\material\\detallesmaterial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\material\\detallesmaterial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\material\\editarmaterial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\material\\editarmaterial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\material\\eliminarmaterial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\material\\eliminarmaterial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\material\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\material\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\controllers\\materialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\controllers\\materialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\detallespago\\eliminardetalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\detallespago\\eliminardetalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\detallespago\\creardetalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\detallespago\\creardetalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classbll\\bllcategoriamaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|solutionrelative:classbll\\bllcategoriamaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classmodelo\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF546C64-D7AC-4105-AB41-04A08A6A41F3}|ClassModelo\\ClassModelo.csproj|solutionrelative:classmodelo\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\controllers\\obracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\controllers\\obracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classbll\\bllpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|solutionrelative:classbll\\bllpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\pago\\detallespagos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\pago\\detallespagos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\pago\\eliminarpago.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\pago\\eliminarpago.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\obra\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\obra\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\obra\\detalles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\obra\\detalles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\proyectogestionpagos\\views\\obra\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6527895-D540-4619-9D5F-BB5C9963E416}|ProyectoGestionPagos\\ProyectoGestionPagos.csproj|solutionrelative:proyectogestionpagos\\views\\obra\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classbll\\bllobra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2389806E-EFD4-412F-A541-476F4680AC72}|ClassBLL\\ClassBLL.csproj|solutionrelative:classbll\\bllobra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F88AC3D-32D9-4A86-BBEB-8D0C314423D0}|ClassDAL\\ClassDAL.csproj|C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\classdal\\dalmysql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F88AC3D-32D9-4A86-BBEB-8D0C314423D0}|ClassDAL\\ClassDAL.csproj|solutionrelative:classdal\\dalmysql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BLLDetallesPago.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLDetallesPago.cs",
+              "RelativeDocumentMoniker": "ClassBLL\\BLLDetallesPago.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLDetallesPago.cs",
+              "RelativeToolTip": "ClassBLL\\BLLDetallesPago.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAAKMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:29:20.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DetallesPagoController.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\DetallesPagoController.cs",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Controllers\\DetallesPagoController.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\DetallesPagoController.cs",
+              "RelativeToolTip": "ProyectoGestionPagos\\Controllers\\DetallesPagoController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAKoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:27:06.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Pago\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\Index.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Pago\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T19:46:45.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PagoController.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\PagoController.cs",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Controllers\\PagoController.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\PagoController.cs",
+              "RelativeToolTip": "ProyectoGestionPagos\\Controllers\\PagoController.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAAADwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T19:51:30.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditarPago.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\EditarPago.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Pago\\EditarPago.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\EditarPago.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Pago\\EditarPago.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:11:58.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T22:38:46.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DetallesDetallesPagos.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\DetallesDetallesPagos.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\DetallesPago\\DetallesDetallesPagos.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\DetallesDetallesPagos.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\DetallesPago\\DetallesDetallesPagos.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:39:42.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Obra\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Index.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Obra\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAABkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:34:43.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Editar.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Obra\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Editar.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Obra\\Editar.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAmwDgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:34:19.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrearPago.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\CrearPago.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Pago\\CrearPago.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\CrearPago.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Pago\\CrearPago.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T19:49:07.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DetallesPago.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\DetallesPago.cs",
+              "RelativeDocumentMoniker": "ClassModelo\\DetallesPago.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\DetallesPago.cs",
+              "RelativeToolTip": "ClassModelo\\DetallesPago.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:34:58.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Material.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\Material.cs",
+              "RelativeDocumentMoniker": "ClassModelo\\Material.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\Material.cs",
+              "RelativeToolTip": "ClassModelo\\Material.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:44:10.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NotaCompra.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\NotaCompra.cs",
+              "RelativeDocumentMoniker": "ClassModelo\\NotaCompra.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\NotaCompra.cs",
+              "RelativeToolTip": "ClassModelo\\NotaCompra.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:44:11.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\DetallesPago\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\Index.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\DetallesPago\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:40:33.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BLLMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLMaterial.cs",
+              "RelativeDocumentMoniker": "ClassBLL\\BLLMaterial.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLMaterial.cs",
+              "RelativeToolTip": "ClassBLL\\BLLMaterial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEgAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:43:41.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EditarDetalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\EditarDetalle.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\DetallesPago\\EditarDetalle.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\EditarDetalle.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\DetallesPago\\EditarDetalle.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:39:52.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CategoriaMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\CategoriaMaterial.cs",
+              "RelativeDocumentMoniker": "ClassModelo\\CategoriaMaterial.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\CategoriaMaterial.cs",
+              "RelativeToolTip": "ClassModelo\\CategoriaMaterial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:44:06.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DetalleContrarecibo.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\DetalleContrarecibo.cs",
+              "RelativeDocumentMoniker": "ClassModelo\\DetalleContrarecibo.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\DetalleContrarecibo.cs",
+              "RelativeToolTip": "ClassModelo\\DetalleContrarecibo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:44:07.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Obra.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\Obra.cs",
+              "RelativeDocumentMoniker": "ClassModelo\\Obra.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\Obra.cs",
+              "RelativeToolTip": "ClassModelo\\Obra.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:42:37.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CrearMaterial.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\CrearMaterial.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Material\\CrearMaterial.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\CrearMaterial.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Material\\CrearMaterial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:37:40.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DetallesMaterial.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\DetallesMaterial.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Material\\DetallesMaterial.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\DetallesMaterial.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Material\\DetallesMaterial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:37:51.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditarMaterial.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\EditarMaterial.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Material\\EditarMaterial.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\EditarMaterial.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Material\\EditarMaterial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:38:03.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EliminarMaterial.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\EliminarMaterial.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Material\\EliminarMaterial.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\EliminarMaterial.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Material\\EliminarMaterial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:38:14.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Material\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Material\\Index.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Material\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:38:24.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\packages.config",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\packages.config",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\packages.config",
+              "RelativeToolTip": "ProyectoGestionPagos\\packages.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-03-18T22:38:19.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MaterialController.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\MaterialController.cs",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Controllers\\MaterialController.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\MaterialController.cs",
+              "RelativeToolTip": "ProyectoGestionPagos\\Controllers\\MaterialController.cs",
+              "ViewState": "AQIAAHwAAAAAAAAAAAAAAAwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:46:21.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EliminarDetalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\EliminarDetalle.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\DetallesPago\\EliminarDetalle.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\EliminarDetalle.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\DetallesPago\\EliminarDetalle.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:40:03.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CrearDetalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\CrearDetalle.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\DetallesPago\\CrearDetalle.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\DetallesPago\\CrearDetalle.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\DetallesPago\\CrearDetalle.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:38:44.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BLLCategoriaMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLCategoriaMaterial.cs",
+              "RelativeDocumentMoniker": "ClassBLL\\BLLCategoriaMaterial.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLCategoriaMaterial.cs",
+              "RelativeToolTip": "ClassBLL\\BLLCategoriaMaterial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:43:44.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Pago.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\Pago.cs",
+              "RelativeDocumentMoniker": "ClassModelo\\Pago.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassModelo\\Pago.cs",
+              "RelativeToolTip": "ClassModelo\\Pago.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:25:41.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DetallesPagos.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\DetallesPagos.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Pago\\DetallesPagos.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\DetallesPagos.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Pago\\DetallesPagos.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:12:08.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BLLPago.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLPago.cs",
+              "RelativeDocumentMoniker": "ClassBLL\\BLLPago.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLPago.cs",
+              "RelativeToolTip": "ClassBLL\\BLLPago.cs",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T19:52:53.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ObraController.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\ObraController.cs",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Controllers\\ObraController.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\ObraController.cs",
+              "RelativeToolTip": "ProyectoGestionPagos\\Controllers\\ObraController.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAAFUAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:46:33.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProyectoGestionPagos\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:46:06.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EliminarPago.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\EliminarPago.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Pago\\EliminarPago.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Pago\\EliminarPago.cshtml*",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Pago\\EliminarPago.cshtml*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:11:12.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "ProyectoGestionPagos\\App_Start\\BundleConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T22:49:21.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "ProyectoGestionPagos\\App_Start\\RouteConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T22:49:28.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "ProyectoGestionPagos\\App_Start\\FilterConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T22:49:24.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T22:38:48.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Web.config",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Web.config",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Web.config",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-03-18T22:38:35.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Global.asax.cs",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Global.asax.cs",
+              "RelativeToolTip": "ProyectoGestionPagos\\Global.asax.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T22:38:20.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:13:53.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Web.config",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Web.config",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Web.config",
+              "RelativeToolTip": "ProyectoGestionPagos\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-03-18T22:38:07.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Crear.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Obra\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Crear.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Obra\\Crear.cshtml",
+              "ViewState": "AQIAABEAAAAAAAAAAAAQwD4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:33:28.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Detalles.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Detalles.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Obra\\Detalles.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Detalles.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Obra\\Detalles.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:33:51.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "ProyectoGestionPagos\\Views\\Obra\\Eliminar.cshtml",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ProyectoGestionPagos\\Views\\Obra\\Eliminar.cshtml",
+              "RelativeToolTip": "ProyectoGestionPagos\\Views\\Obra\\Eliminar.cshtml",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAQwC4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-18T21:34:32.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BLLObra.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLObra.cs",
+              "RelativeDocumentMoniker": "ClassBLL\\BLLObra.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassBLL\\BLLObra.cs",
+              "RelativeToolTip": "ClassBLL\\BLLObra.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAUwIEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:43:38.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DALMySql.cs",
+              "DocumentMoniker": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassDAL\\DALMySql.cs",
+              "RelativeDocumentMoniker": "ClassDAL\\DALMySql.cs",
+              "ToolTip": "C:\\Users\\jonat\\Downloads\\ProyectoGestionPagos\\ProyectoGestionPagos\\ClassDAL\\DALMySql.cs",
+              "RelativeToolTip": "ClassDAL\\DALMySql.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-18T20:05:05.26Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+﻿@model List<ClassModelo.Obra>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Listado de Obras</h2>
+
+@if (Model != null && Model.Count > 0)
+{
+    <p>
+        <a href="@Url.Action("Crear")">Create New</a>
+    </p>
+    <table border="1" class="table">
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Direccion</th>
+            <th>FechaInicio</th>
+            <th>FechaFinal</th>
+            <th>Dueno</th>
+            <th>Responsable</th>
+            <th>Telefono del Responsable</th>
+            <th>Correo del Responsable</th>
+            <th>Acciones</th>
+        </tr>
+        @foreach (var obra in Model)
+        {
+            <tr>
+                <td>@obra.IdObra</td>
+                <td>@obra.NombreObra</td>
+                <td>@obra.Direccion</td>
+                <td>@obra.FechaInicio</td>
+                <td>@obra.FechaFinal</td>
+                <td>@obra.Dueño</td>
+                <td>@obra.Responsable</td>
+                <td>@obra.TelefonoResp</td>
+                <td>@obra.CorreoResp</td>
+                <td>
+                    <a href="@Url.Action("Detalles", "Obra", new { id = obra.IdObra })">Detalles</a>
+                    <a href="@Url.Action("Editar", "Obra", new { id = obra.IdObra })">Editar</a>
+                    <a href="@Url.Action("Eliminar", "Obra", new { id = obra.IdObra })">Eliminar</a>
+
+                </td>
+            </tr>
+        }
+    </table>
+}
+else
+{
+    <p>No hay obras para mostrar.</p>
+}
+

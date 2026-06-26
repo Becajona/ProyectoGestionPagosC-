@@ -1,0 +1,29 @@
+﻿@model ClassModelo.Pago
+
+@{
+    ViewBag.Title = "DetallesPagos";
+}
+
+<h1>Detalles del Pago</h1>
+
+<div>
+    <h4>ID del Pago: @Model.IdPago</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>Fecha:</dt>
+        <dd>@Model.Fecha.ToShortDateString()</dd>
+
+        <dt>Forma de Pago:</dt>
+        <dd>@Model.FormaPago</dd>
+
+        <dt>Monto del Pago:</dt>
+        <dd>@Model.MontoPago</dd>
+
+        <dt>Extra:</dt>
+        <dd>@Model.Extra</dd>
+    </dl>
+</div>
+
+<div>
+    <a href="@Url.Action("Index", "Pago")">Volver al Listado</a>
+</div>

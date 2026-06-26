@@ -1,0 +1,35 @@
+﻿@model ClassModelo.Pago
+
+@{
+    ViewBag.Title = "EliminarPago";
+}
+
+<h1>Eliminar Pago</h1>
+
+<div>
+    <h4>¿Estás seguro de que deseas eliminar este pago?</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>ID del Pago:</dt>
+        <dd>@Model.IdPago</dd>
+
+        <dt>Fecha:</dt>
+        <dd>@Model.Fecha.ToShortDateString()</dd>
+
+        <dt>Forma de Pago:</dt>
+        <dd>@Model.FormaPago</dd>
+
+        <dt>Monto del Pago:</dt>
+        <dd>@Model.MontoPago</dd>
+
+        <dt>Extra:</dt>
+        <dd>@Model.Extra</dd>
+    </dl>
+
+    <form action="@Url.Action("EliminarConfirmado", "Pago", new { id = Model.IdPago })" method="post">
+        @Html.AntiForgeryToken()
+        <input type="submit" value="Eliminar" class="btn btn-danger" />
+        <a href="@Url.Action("Index", "Pago")">Cancelar</a>
+    </form>
+</div>
+

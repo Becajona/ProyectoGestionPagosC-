@@ -1,0 +1,43 @@
+﻿@model ClassModelo.Material
+@{
+    ViewBag.Title = "EditarMaterial";
+}
+
+<h1>Editar Material</h1>
+
+<div class="row">
+    <div class="col-md-4">
+        @using (Html.BeginForm("Editar", "Material", FormMethod.Post))
+        {
+            @Html.HiddenFor(model => model.IdMaterial)
+
+            <div class="form-group">
+                <label for="NombreMaterial">Nombre del Material:</label>
+                <input type="text" id="NombreMaterial" name="NombreMaterial" class="form-control" value="@Model.NombreMaterial" required />
+            </div>
+
+            <div class="form-group">
+                <label for="Marca">Marca:</label>
+                <input type="text" id="Marca" name="Marca" class="form-control" value="@Model.Marca" required />
+            </div>
+
+            <div class="form-group">
+                <label for="Categoria">Categoría:</label>
+                @Html.DropDownList("Categoria", (IEnumerable<SelectListItem>)ViewBag.Categorias, "Seleccione una categoría", new { @class = "form-control", required = "required" })
+            </div>
+
+            <div class="form-group">
+                <label for="UnidadMedida">Unidad de Medida:</label>
+                <input type="text" id="UnidadMedida" name="UnidadMedida" class="form-control" value="@Model.UnidadMedida" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+        }
+    </div>
+</div>
+
+<div>
+    <a href="@Url.Action("Index", "Material")">Volver al Listado</a>
+</div>
+
+

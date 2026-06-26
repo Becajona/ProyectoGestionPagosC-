@@ -1,0 +1,43 @@
+﻿@model List<ClassModelo.DetallesPago>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Listado de Detalles de Pago</h2>
+
+@if (Model != null && Model.Count > 0)
+{
+    <p>
+        <a href="@Url.Action("CrearDetalle")">Crear Nuevo Detalle de Pago</a>
+    </p>
+    <table border="1" class="table">
+        <tr>
+            <th>ID</th>
+            <th>Pago</th>
+            <th>Nota de Pago</th>
+            <th>Monto Nota</th>
+            <th>Extra</th>
+        </tr>
+        @foreach (var detallePago in Model)
+        {
+            <tr>
+                <td>@detallePago.IdDetallePago</td>
+                <td>@detallePago.Pago</td>
+                <td>@detallePago.NotaPaga</td>
+                <td>@detallePago.MontoNota</td>
+                <td>@detallePago.Extra</td>
+                <td>
+                    <a href="@Url.Action("DetallesDetallesPagos", "DetallesPago", new { id = detallePago.IdDetallePago })">Detalles</a>
+                    <a href="@Url.Action("EditarDetalle", "DetallesPago", new { id = detallePago.IdDetallePago })">Editar</a>
+                    <a href="@Url.Action("EliminarDetalle", "DetallesPago", new { id = detallePago.IdDetallePago })">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </table>
+}
+else
+{
+    <p>No hay detalles de pago para mostrar.</p>
+}
+
